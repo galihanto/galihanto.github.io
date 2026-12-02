@@ -203,3 +203,20 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
   </body>
 </html>
+
+
+<script src="https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js"></script>
+<script>
+mixpanel.init('0fbcb7d8eb6bd69b3c43fa2ad53c5a2e', { debug: true });
+mixpanel.track('page_viewed', { page_path: '/resume', page_title: 'Galih Febrianto | Resume', landing_page: '/resume', referrer_source: 'google', utm_campaign: 'spring_search' });
+mixpanel.track('section_interacted', { resume_section: 'background', interaction_type: 'expand', target_subsection: 'summary', time_since_page_load_ms: 4200 });
+mixpanel.track('scroll_depth_reached', { page_path: '/resume', scroll_percent: 75, is_max_scroll: false, time_on_page_ms: 18000 });
+mixpanel.track('time_on_page_bucketed', { page_path: '/resume', time_bucket_seconds: 30, scroll_percent_max: 75, device_type: 'desktop' });
+mixpanel.track('outbound_click', { outbound_destination: 'linkedin', link_label: 'LinkedIn', page_path: '/resume', resume_section_attribution: 'background', click_order_in_session: 1 });
+mixpanel.track('contact_form_started', { entry_page: '/resume', referrer_source: 'direct', form_variant: 'default', utm_campaign: 'spring_search' });
+mixpanel.track('contact_field_completed', { field_name: 'email', is_valid: true, completion_order: 2, time_since_form_start_ms: 9800 });
+mixpanel.track('contact_submit_attempted', { entry_page: '/resume', submit_result: 'attempted', message_length_chars: 148, validation_errors_count: 0 });
+mixpanel.track('contact_submit_success', { entry_page: '/resume', referrer_source: 'direct', utm_campaign: 'spring_search', submit_time_ms: 14500 });
+mixpanel.track('contact_submit_failed_or_abandoned', { failure_status: 'abandoned_no_submit_success', entry_page: '/resume', referrer_source: 'direct', time_on_form_ms: 60000 });
+</script>
+  
